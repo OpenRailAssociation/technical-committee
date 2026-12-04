@@ -50,6 +50,7 @@ There are some projects within OpenRail Association outside of the railway and t
 * [github-org-manager](https://github.com/OpenRailAssociation/github-org-manager) to manage permissions and settings in a GitHub organization
 * [hack4rail-website](https://github.com/OpenRailAssociation/hack4rail-website), website for Hack4Rail, the international hackathon for and by the railway sector (formerly known as Dreiländerhack)
 * [landscape](https://github.com/OpenRailAssociation/landscape), and experimental overview of Open Source projects in railways and transportation
+* [meetup](https://github.com/OpenRailAssociation/meetup), landing page for the regular OpenRail community meetup
 * [nextcloud-forms-to-tables](https://github.com/OpenRailAssociation/nextcloud-forms-to-tables), convert Nextcloud Forms submissions to Nextcloud Table rows
 * [openrail-ai-toolkit](https://github.com/OpenRailAssociation/openrail-ai-toolkit), material, templates, instructions, and tools useful when working with AI agents on OpenRail topics
 * [openrail-ansible](https://github.com/OpenRailAssociation/openrail-ansible), Ansible playbooks for managing OpenRail's infrastructure
