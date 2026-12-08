@@ -12,3 +12,5 @@ assignees: ''
   * [ ] Update README header adding information about the status of the project.
   * [ ] Update the `publiccode.yml` editing `developmentStatus` field
 * [ ] Archive the project's repositories.
+* [ ] Update project list at https://projects.openrailassociation.org/docs/joining/projects/
+
