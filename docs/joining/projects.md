@@ -45,6 +45,7 @@ There are some projects within OpenRail Association outside of the railway and t
 
 * [annual-report](https://github.com/OpenRailAssociation/annual-report), sources for annual reports of the OpenRail Association
 * [authentik-user-manager](https://github.com/OpenRailAssociation/authentik-user-manager), manage users and their groups on Authentik instances by local configuration YAML files
+* [calendar-orga](https://github.com/OpenRailAssociation/calendar-orga), web interface to manage shared Nextcloud calendars as a team
 * [compliance-assistant](https://github.com/OpenRailAssociation/compliance-assistant), helping with tasks for license reviews, e.g. creating and enriching SBOMs
 * [FOSDEM](https://github.com/OpenRailAssociation/FOSDEM) for organizing the "Railways and Open Transportation" devroom at the FOSDEM conference
 * [github-org-manager](https://github.com/OpenRailAssociation/github-org-manager) to manage permissions and settings in a GitHub organization
