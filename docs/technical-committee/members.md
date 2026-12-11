@@ -15,6 +15,7 @@ The current members of the Technical Committee are:
 * [Tristram Gräbener](https://github.com/Tristramg) (liblrs)
 * [Artem Grinstein](https://github.com/artfh) (MscViewer)
 * [Jens Grote](https://github.com/JensGrote) (OSCAL4Rail)
+* [Max Katz-Christy](https://github.com/maxtkc) (GTFS.zone)
 * [Loic Hamelin](https://github.com/loic-hamelin) (SNCF Réseau, appointed)
 * [Cornelius Schumacher](https://github.com/cornelius) (DB Systel, appointed)
 * [Peter Keller](https://github.com/Keller-Peter) (SBB, appointed)
