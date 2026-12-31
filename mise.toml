@@ -35,7 +35,7 @@ run = "hugo -s {{vars.source_dir}} server"
 [tasks.linkcheck]
 depends = ["build"]
 description = "Check for broken links using lychee"
-tools = { lychee = "0.24.2" }
+tools = { lychee = "0.25.0" }
 run = '''
 lychee \
   --max-concurrency 5 --cache --max-cache-age 1h \
